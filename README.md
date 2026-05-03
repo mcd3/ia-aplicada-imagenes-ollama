@@ -31,7 +31,10 @@ ia-aplicada-imagenes-ollama/
 ├── estilo_jabenito.txt
 ├── scripts/
 │   ├── procesamiento_masivo_fotos.ps1
-│   └── procesar_fotos_ollama.py
+│   ├── procesar_fotos_ollama.py
+│   ├── procesar_fotos_ollama_v4_12_1_mover_analizadas.py
+│   ├── ejecutar_v4_ideal.ps1
+│   └── ejecutar_v4_la_ideal.txt
 ├── docs/
 │   ├── parte_1_procesamiento_masivo_imagenes.md
 │   ├── parte_2_analisis_imagenes_ollama.md
@@ -187,8 +190,8 @@ Ejemplo de ejecución:
 ```powershell
 cd D:/JABENITO/IA
 
-python ./scripts/procesar_fotos_ollama.py `
-  --input "D:/JABENITO/Fotos/ia" `
+python ./scripts/procesar_fotos_ollama_v4_12_1_mover_analizadas.py `
+  --input "D:/JABENITO/Fotos" `
   --output-dir "D:/JABENITO/IA/salida" `
   --vision-model "gemma4" `
   --writer-model "qwen3:8b" `
@@ -200,6 +203,14 @@ python ./scripts/procesar_fotos_ollama.py `
   --processed-dir "D:/JABENITO/Fotos/analizadas" `
   --force
 ```
+
+También se incluye una copia lista para ejecutar:
+
+```powershell
+./scripts/ejecutar_v4_ideal.ps1
+```
+
+El archivo `procesar_fotos_ollama.py` se mantiene como alias corto, pero el nombre original de trabajo es `procesar_fotos_ollama_v4_12_1_mover_analizadas.py`.
 
 ## Modelos probados
 
