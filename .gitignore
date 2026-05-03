@@ -1,0 +1,31 @@
+# Entornos Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Salidas generadas
+salida/
+output/
+*.db
+*.sqlite
+*.sqlite3
+*.xlsx
+*.log
+
+# Imágenes y carpetas de trabajo locales
+Fotos/
+original/
+ia/
+ig/
+n/
+p/
+m/
+th/
+analizadas/
+
+# Ficheros temporales
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
